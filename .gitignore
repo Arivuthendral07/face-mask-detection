@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+data/with_mask/*
+data/without_mask/*
+!data/with_mask/.gitkeep
+!data/without_mask/.gitkeep
+models/*.pt
+outputs/*.png
+outputs/*.txt
